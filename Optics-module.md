@@ -1,0 +1,1 @@
+The optics module provides tools for propagation of the laser field through the optical cavity.
