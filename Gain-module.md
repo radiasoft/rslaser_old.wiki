@@ -1,0 +1,1 @@
+The gain module provides tools for following the state of the gain medium and computing the interaction with the laser pulse.
